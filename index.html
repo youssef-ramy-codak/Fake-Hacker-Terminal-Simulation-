@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Terminal Simulation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="screen">
+
+    <!-- 🔥 الخلفية -->
+    <div class="matrix-bg" id="matrix"></div>
+
+    <!-- 🔥 البوكس -->
+    <div class="panel">
+      <h2>Terminal Access</h2>
+
+      <input type="text" id="name" placeholder="Enter your name">
+      <input type="text" id="phone" placeholder="Enter 11-digit number">
+
+      <button onclick="startHack()">Start Simulation</button>
+
+      <div id="log"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
